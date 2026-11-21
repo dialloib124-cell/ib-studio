@@ -50,23 +50,17 @@ function App() {
 <p>
   IB Studio crée des sites web premium pour les artistes, les labels, les DJ
   et les créateurs qui veulent développer leur activité et renforcer leur image.
-</p>
+</p>      
 
-            <div className="buttons">
-              <a href="#services" className="btn">
-                Découvrir nos solutions
-              </a>
-<a
-  href="https://ib-studio-business.dialloib124.chatgpt.site/offre"
-  className="btn"
->
-  Découvrir l’offre à 490 €
-</a>
-              <a href="#contact" className="btn btn-outline">
-                parler de mon projet
-              </a>
-            </div>
-          </div>
+<div className="buttons">
+  <a
+    href="https://ib-studio-business.dialloib124.chatgpt.site/offre"
+    className="btn"
+  >
+    Découvrir l'offre à 490 €
+  </a>
+</div>
+</div>
 
           <div className="hero-image">
             <img
