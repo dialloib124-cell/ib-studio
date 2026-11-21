@@ -54,7 +54,7 @@ function App() {
 
 <div className="buttons">
   <a
-    href="https://ib-studio-business.dialloib124.chatgpt.site/offre"
+    href="https://business.ibstudio-agency.com/offre#projet"
     className="btn"
   >
     Découvrir l'offre à 490 €
