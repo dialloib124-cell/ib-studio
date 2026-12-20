@@ -957,7 +957,7 @@ form select option {
     overflow-x: hidden;
   }
 
-  h1 {
+  :not(.hero-text) > h1 {
     font-size: clamp(42px, 11vw, 64px) !important;
     line-height: 1.08 !important;
   }
@@ -1045,4 +1045,63 @@ form select option {
   .music-artist-main h3 { font-size: clamp(15px, 4.2vw, 22px); margin-top: 12px; }
   .music-artist-main p, .music-artist-main span, .music-artist-extra { font-size: 12px; line-height: 1.5; }
   .music-artist-extra { padding: 14px 12px; min-height: 64px; }
+}
+
+.menu-toggle { display: none; }
+@media (max-width: 900px) {
+  .header {
+    position: sticky;
+    top: 0;
+    flex-flow: row wrap;
+    min-height: 0;
+    padding: 8px 4%;
+    gap: 0 12px;
+  }
+  .header .logo { font-size: 20px; letter-spacing: 3px; margin-right: auto; }
+  .header .whatsapp-float {
+    position: static;
+    width: 44px;
+    height: 44px;
+    font-size: 22px;
+    box-shadow: none;
+  }
+  .menu-toggle {
+    display: block;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    background: transparent;
+    color: #f5b934;
+    font-size: 26px;
+    cursor: pointer;
+  }
+  .header nav { display: none; }
+  .header nav.expanded {
+    display: flex;
+    flex-direction: column;
+    flex-basis: 100%;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 0;
+    padding: 10px 0;
+    max-height: 65vh;
+    overflow-y: auto;
+  }
+  .header nav a { padding: 10px; text-align: center; width: 100%; }
+  html { scroll-padding-top: 64px; }
+  #accueil.hero {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+    padding: 28px 5% 40px;
+    gap: 30px;
+    text-align: left;
+
+  }
+  .hero-text { margin: auto; width: 100%; }
+  .hero-text .subtitle { font-size: 11px; letter-spacing: 3px; margin-bottom: 14px; }
+  #accueil h1 { font-size: clamp(29px, 8.4vw, 42px); line-height: 1.1; letter-spacing: -0.8px; margin: 0 0 16px; }
+  .hero-text p:not(.subtitle) { font-size: 16px; line-height: 1.45; margin: 0; }
+  #accueil .buttons { display: grid; gap: 10px; margin: 20px 0 0; }
+  #accueil .buttons a { text-align: center; padding: 13px 8px; margin: 0; width: 100%; }
+  #accueil .btn-primary { background: #f5b934; color: #101010; font-weight: 700; }
 }
