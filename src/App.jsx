@@ -1,7 +1,7 @@
 import "./App.css";
 import AOS from "aos";
 import "aos/dist/aos.css";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 const examples = [
   { category: "Coiffure et beauté", name: "Rosa Style", detail: "Présentez vos prestations et facilitez la prise de contact.", status: "Site client", url: "https://rosastyle.fr", image: "https://rosastyle.fr/assets/rosa-logo.png", logo: true },
   { category: "Décoration et intérieur", name: "Essentiel et M.O.Y", detail: "Mettez en valeur votre univers et vos accompagnements.", status: "Site client · Livré", url: "https://essentieletmoy.com", image: "https://essentiel-et-moy.dialloib124.chatgpt.site/assets/salon-hd.jpg" },
@@ -10,6 +10,7 @@ const examples = [
 ];
 
 function App() {
+  const [menuOpen, setMenuOpen] = useState(false);
   useEffect(() => {
     AOS.init({
       duration: 600,
@@ -19,12 +20,35 @@ function App() {
 
   return (
     <>
-      <header className="header">
+      <header className="header" onKeyDown={event => {
+        if (event.key === "Escape" && menuOpen) {
+          setMenuOpen(false);
+          event.currentTarget.querySelector("button").focus();
+        }
+      }}>
         <div className="logo">
   <span>IB</span> STUDIO
 </div>
 
-        <nav>
+        <a
+  href="https://wa.me/33650744061?text=Bonjour%20IB%20Studio%2C%20je%20souhaite%20discuter%20de%20mon%20projet."
+  className="whatsapp-float"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Contacter IB Studio sur WhatsApp"
+>
+  <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+    <path d="M5 18a10 10 0 1 1 4 3l-6 1z" />
+    <path fill="currentColor" stroke="none" d="M7 7q2-2 3 0l1 2-1.5 2q1 2 4 3l1.5-1.5 3 1.5q0 4-4 3Q6 14 7 7Z" />
+  </svg>
+</a>
+        <button type="button" className="menu-toggle" aria-controls="primary-nav"
+          aria-expanded={menuOpen} aria-label={menuOpen ? "Fermer le menu" : "Ouvrir le menu"}
+          onClick={() => setMenuOpen(!menuOpen)}>
+          {menuOpen ? "×" : "☰"}
+        </button>
+        <nav id="primary-nav" className={menuOpen ? "expanded" : ""}
+          onClick={() => setMenuOpen(false)}>
           <a href="#accueil">Accueil</a>
 <a href="#services">Services</a>
 <a href="#realisations">Exemples</a>
@@ -38,7 +62,6 @@ function App() {
         <section
           id="accueil"
           className="hero"
-          data-aos="fade-up"
         >
           <div className="hero-text">
             <p className="subtitle">STUDIO CRÉATIF DIGITAL</p>
@@ -354,15 +377,6 @@ function App() {
             </button>
           </form>
         </section>
-        <a
-  href="https://wa.me/33650744061?text=Bonjour%20IB%20Studio%2C%20je%20souhaite%20discuter%20de%20mon%20projet."
-  className="whatsapp-float"
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Contacter IB Studio sur WhatsApp"
->
-  ☎
-</a>
       </main>
 
       <footer>
