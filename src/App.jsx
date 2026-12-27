@@ -1,4 +1,4 @@
-import "./App.css";
+﻿import "./App.css";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import { useEffect } from "react";
@@ -211,8 +211,8 @@ function App() {
 
   <div className="pricing-grid">
     <article className="pricing-card">
-      <h3>STARTER</h3>
-      <p className="price">À partir de 250€</p>
+      <h3>ESSENTIEL</h3>
+      <p className="price">À partir de 490€</p>
       <ul>
         <li>Site vitrine 1 page</li>
         <li>Design responsive</li>
@@ -221,13 +221,13 @@ function App() {
         <li>Livraison 24-48 heures</li>
       </ul>
       <a href="https://buy.stripe.com/bJeaF0c6ebDadcSe3NdQQ00" className="btn">
-        Payer l’offre Starter — 250 €
+        Payer l’offre ESSENTIEL — 490 €
       </a>
     </article>
     <article className="pricing-card pricing-featured">
       <span className="badge">Populaire</span>
       <h3>PRO</h3>
-      <p className="price">À partir de 500€</p>
+      <p className="price">À partir de 790€</p>
       <ul>
         <li>Site multi-sections</li>
         <li>Design personnalisé</li>
@@ -236,13 +236,13 @@ function App() {
         <li>Livraison 48 heures à 1 semaine</li>
       </ul>
       <a href="https://buy.stripe.com/6oU3cyb2a36Egp4bVFdQQ01" className="btn">
-        Payer l’offre Pro — 500 €
+        Payer l’offre Pro — 790 €
       </a>
     </article>
 
     <article className="pricing-card">
       <h3>PREMIUM</h3>
-      <p className="price">À partir de 900€</p>
+      <p className="price">À partir de 990€</p>
       <ul>
         <li>Tout le pack Pro</li>
         <li>Boutique en ligne</li>
@@ -252,7 +252,7 @@ function App() {
         <li>Livraison 1-2 semaines</li>
       </ul>
       <a href="https://buy.stripe.com/00w4gC1rA0Ywfl01h1dQQ02" className="btn">
-        Payer l’offre Premium — 900 €
+        Payer l’offre Premium — 990 €
       </a>
       </article>
 </div>
